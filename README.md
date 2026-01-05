@@ -30,34 +30,6 @@
   - `tailwindcss` & `postcss`
 - **Управление состоянием**: React Context API
 
-## 📦 Установка и запуск
-
-1.  **Клонируйте репозиторий**
-
-    ```bash
-    git clone <repository-url>
-    cd home-work-48-React-MaterialUi-TailwindCSS-AntDesign
-    ```
-
-2.  **Установите зависимости**
-
-    ```bash
-    yarn install
-    # или
-    npm install
-    ```
-
-3.  **Запустите сервер разработки**
-
-    ```bash
-    yarn dev
-    # или
-    npm run dev
-    ```
-
-4.  **Откройте приложение**
-    Перейдите по адресу [http://localhost:5173](http://localhost:5173) в вашем браузере.
-
 ## 📂 Структура проекта
 
 ```
@@ -74,7 +46,3 @@ src/
 ├── main.tsx             # Точка входа
 └── index.css            # Глобальные стили
 ```
-
-## 📝 Лицензия
-
-Этот проект создан в образовательных целях в рамках Домашнего задания 48.
